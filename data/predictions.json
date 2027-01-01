@@ -16,7 +16,7 @@
     "liveMatch": true,
     "embedUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ",
     "homeScore": 0,
-    "awayScore": 0,
+    "awayScore": 0
   },
   {
     "id": "sample-vip-001",
@@ -35,7 +35,7 @@
     "liveMatch": true,
     "embedUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ",
     "homeScore": 0,
-    "awayScore": 0,
+    "awayScore": 0
   },
   {
     "id": "d-fb-001",
@@ -55,7 +55,7 @@
     "liveMatch": true,
     "embedUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ",
     "homeScore": 3,
-    "awayScore": 1,
+    "awayScore": 1
   },
   {
     "id": "d-fb-002",
@@ -75,7 +75,7 @@
     "liveMatch": true,
     "embedUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ",
     "homeScore": 1,
-    "awayScore": 4,
+    "awayScore": 4
   },
   {
     "id": "d-fb-003",
