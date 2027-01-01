@@ -1,1 +1,5 @@
-{"Home FC":{"logo":"assets/images/team-placeholder.svg"},"Away United":{"logo":"assets/images/team-placeholder.svg"},"City Athletic":{"logo":"assets/images/team-placeholder.svg"},"Rovers FC":{"logo":"assets/images/team-placeholder.svg"}}
+{
+  "Home FC":{"logo":"assets/images/team-placeholder.svg"},
+  "Manchester United":{"logo":"https://en.wikipedia.org/wiki/File:Manchester_United_FC_crest.svg"},
+  "City Athletic":{"logo":"assets/images/team-placeholder.svg"},
+  "Rovers FC":{"logo":"assets/images/team-placeholder.svg"}}
