@@ -1,5 +1,5 @@
 {
-  "Home FC":{"logo":"assets/images/team-placeholder.svg"},
+  "Arsenal FC":{"logo":"https://en.wikipedia.org/wiki/File:Arsenal_FC.svg"},
   "Manchester United":{"logo":"https://en.wikipedia.org/wiki/File:Manchester_United_FC_crest.svg"},
-  "City Athletic":{"logo":"assets/images/team-placeholder.svg"},
-  "Rovers FC":{"logo":"assets/images/team-placeholder.svg"}}
+  "Athletic FC":{"logo":"assets/images/team-placeholder.svg"},
+  "Barcelona FC":{"logo":"assets/images/team-placeholder.svg"}}
