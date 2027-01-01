@@ -1,5 +1,7 @@
 {
-  "Arsenal FC":{"logo":"https://en.wikipedia.org/wiki/File:Arsenal_FC.svg"},
-  "Manchester United":{"logo":"https://en.wikipedia.org/wiki/File:Manchester_United_FC_crest.svg"},
-  "Athletic FC":{"logo":"https://en.wikipedia.org/wiki/File:Club_Athletic_Bilbao_logo.svg"},
-  "Barcelona FC":{"logo":"https://en.wikipedia.org/wiki/File:FC_Barcelona_(crest).svg"}}
+  "Liverpool FC": {"logo":"https://en.wikipedia.org/wiki/Special:FilePath/Liverpool_FC.svg"},
+  "Manchester United": {"logo":"https://en.wikipedia.org/wiki/Special:FilePath/Manchester_United_FC_crest.svg"},
+  "Arsenal FC": {"logo":"https://en.wikipedia.org/wiki/Special:FilePath/Arsenal_FC.svg"},
+  "Athletic FC": {"logo":"https://en.wikipedia.org/wiki/Special:FilePath/Athletic_Club_Bilbao_logo.svg"},
+  "Barcelona FC": {"logo":"https://en.wikipedia.org/wiki/Special:FilePath/FC_Barcelona_(crest).svg"}
+}
