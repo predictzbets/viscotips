@@ -35,9 +35,13 @@
 @media(max-width:520px){.sport-strip{margin-left:0;margin-right:0;padding-bottom:12px}.sport-tab{padding:9px 11px;font-size:11px}.sport-count{min-width:18px;height:18px}}
 
 
-/* Optional final scores and settled-result icons on prediction cards */
-.match-score{display:flex;justify-content:center;align-items:center;margin:-3px 0 -2px;color:#171c25;font:800 20px/1.2 "Space Grotesk",sans-serif;letter-spacing:.4px}
-.match-score span{display:inline-block;padding:4px 13px;border-radius:7px;background:#e2e5d8;border:1px solid #c8cdbb}
-.vip-card .match-score{color:#24180b}
-.vip-card .match-score span{background:#f7e3c1;border-color:#d8a45f}
-.card-bottom .card-result-icon{display:inline-grid;place-items:center;width:27px;height:27px;min-width:27px;border-radius:5px;font-size:18px;line-height:1}
+
+
+/* Score replaces VS and uses the matching settled-result colour */
+.match-row .match-score{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-width:58px;padding:0 7px;margin:0 3px;font:800 20px/1.2 "Space Grotesk",sans-serif;letter-spacing:.2px;text-align:center}
+.match-row .match-score span{display:inline-block;padding:5px 9px;border-radius:6px;background:#e2e5d8;border:1px solid #c8cdbb;color:#34382d;white-space:nowrap}
+.match-row .match-score.score-won span{background:#20a953;border-color:#16964a;color:#fff}
+.match-row .match-score.score-lost span{background:#d9322d;border-color:#c9252a;color:#fff}
+.match-row .match-score.score-void span{background:#777d82;border-color:#697077;color:#fff}
+.match-row .match-score.score-pending span{background:#d99a3e;border-color:#c4862d;color:#24180b}
+@media(max-width:520px){.match-row .match-score{min-width:48px;font-size:17px;padding:0 3px}.match-row .match-score span{padding:5px 6px}}
